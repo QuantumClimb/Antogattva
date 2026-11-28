@@ -1,6 +1,6 @@
 {
-  "name": "Aarohan Foundation",
-  "description": "Grassroots Indian NGO empowering rural communities across 11 core development objectives with transparent giving and an artisan livelihood shop.",
+  "name": "Antogattva Foundation",
+  "description": "Grassroots NGO empowering rural communities across 11 core development objectives with transparent giving and an artisan livelihood shop.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
